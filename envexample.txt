@@ -1,0 +1,11 @@
+# Discord bot token (required)
+DISCORD_KEY=your_discord_bot_token_here
+
+# OpenRouter API key (required) — used for the AI verdict
+OPENROUTER_KEY=your_openrouter_api_key_here
+
+# URLhaus Auth-Key (optional) — enables URLhaus lookups
+URLHAUS_KEY=
+
+# Google Safe Browsing API key (optional) — enables GSB checks
+GOOGLE_SAFEBROWSING_KEY=
